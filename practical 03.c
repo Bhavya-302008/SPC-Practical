@@ -12,3 +12,4 @@ printf("Area of circle with radius %.1f is %.2f\n", radius, area);
 printf("Comments do not appear in the output.\n");
 return 0;
 }
+
